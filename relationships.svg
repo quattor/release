@@ -213,7 +213,7 @@
 <g id="node15" class="node">
 <title>configuration-modules-core#1866</title>
 <g id="a_node15"><a xlink:href="https://github.com/quattor/configuration-modules-core/pull/1866" xlink:title="configuration-modules-core#1866 (pull-request)" target="_parent">
-<polygon fill="#6cc644" stroke="#000000" points="192,-481.5 16,-481.5 16,-431.5 192,-431.5 192,-481.5"/>
+<polygon fill="#6e5494" stroke="#000000" points="192,-481.5 16,-481.5 16,-431.5 192,-431.5 192,-481.5"/>
 <text text-anchor="middle" x="104" y="-459.5" font-family="Sans" font-size="10.00" fill="#000000">ncm-network: nmstate support for</text>
 <text text-anchor="middle" x="104" y="-448.5" font-family="Sans" font-size="10.00" fill="#000000">linux bridges</text>
 </a>
@@ -223,7 +223,7 @@
 <g id="node16" class="node">
 <title>configuration-modules-core#1721</title>
 <g id="a_node16"><a xlink:href="https://github.com/quattor/configuration-modules-core/issues/1721" xlink:title="configuration-modules-core#1721 (issue)" target="_parent">
-<path fill="#6cc644" stroke="#000000" d="M463,-481.5C463,-481.5 339,-481.5 339,-481.5 333,-481.5 327,-475.5 327,-469.5 327,-469.5 327,-443.5 327,-443.5 327,-437.5 333,-431.5 339,-431.5 339,-431.5 463,-431.5 463,-431.5 469,-431.5 475,-437.5 475,-443.5 475,-443.5 475,-469.5 475,-469.5 475,-475.5 469,-481.5 463,-481.5"/>
+<path fill="#6e5494" stroke="#000000" d="M463,-481.5C463,-481.5 339,-481.5 339,-481.5 333,-481.5 327,-475.5 327,-469.5 327,-469.5 327,-443.5 327,-443.5 327,-437.5 333,-431.5 339,-431.5 339,-431.5 463,-431.5 463,-431.5 469,-431.5 475,-437.5 475,-443.5 475,-443.5 475,-469.5 475,-469.5 475,-475.5 469,-481.5 463,-481.5"/>
 <text text-anchor="middle" x="401" y="-459.5" font-family="Sans" font-size="10.00" fill="#000000">ncm-network: nmstate, add</text>
 <text text-anchor="middle" x="401" y="-448.5" font-family="Sans" font-size="10.00" fill="#000000">support for Linux bridges</text>
 </a>
