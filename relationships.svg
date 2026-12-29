@@ -549,8 +549,8 @@
 <g id="a_node39"><a xlink:href="https://github.com/quattor/ncm-cdispd/pull/67" xlink:title="ncm-cdispd#67 (pull-request)" target="_parent">
 <polygon fill="#6cc644" stroke="#000000" points="187.5,-599 20.5,-599 20.5,-538 187.5,-538 187.5,-599"/>
 <text text-anchor="middle" x="104" y="-577" font-family="Sans" font-size="10.00" fill="#000000">Let systemd restart ncm-cdispd</text>
-<text text-anchor="middle" x="104" y="-566" font-family="Sans" font-size="10.00" fill="#000000">after a crash and report failed</text>
-<text text-anchor="middle" x="104" y="-555" font-family="Sans" font-size="10.00" fill="#000000">units</text>
+<text text-anchor="middle" x="104" y="-566" font-family="Sans" font-size="10.00" fill="#000000">after a crash and retire the</text>
+<text text-anchor="middle" x="104" y="-555" font-family="Sans" font-size="10.00" fill="#000000">hourly cron check</text>
 </a>
 </g>
 </g>
